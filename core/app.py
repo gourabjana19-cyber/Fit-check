@@ -3,7 +3,7 @@ import os
 import pandas as pd
 import streamlit as st
 from styles import CUSTOM_CSS, HERO_HTML
-from core.ai_coach import ask_ai
+from ai_coach import ask_ai
 from core.face_analyzer import analyze_face
 from core.fitness import calc_tdee, get_bmi_info, get_fitness_plan
 
