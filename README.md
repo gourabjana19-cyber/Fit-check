@@ -1,3 +1,6 @@
+## Live Demo
+
+[Click here to try Fit Check](https://fit-check-bma7dhc22empzlhpfktpzv.streamlit.app/)
 # AI Face Fat Analyzer & Fitness Studio
 
 A modular Streamlit web application that analyzes facial proportions using MediaPipe Face Landmarker, calculates BMI and daily calorie targets (TDEE), tracks progress over time, and provides personalized coaching via the Gemini API.
